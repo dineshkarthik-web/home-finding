@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RentHub - Modern Rental Discovery</title>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Main Layout -->
+        <nav class="navbar glass">
+            <div class="logo">
+                <i data-lucide="home"></i>
+                <span>RentHub</span>
+            </div>
+            <div class="nav-links">
+                <a href="#" class="active" onclick="navigate('home')">Home</a>
+                <a href="#" onclick="navigate('search')">Search</a>
+                <a href="#" onclick="navigate('saved')">Saved</a>
+                <a href="#" onclick="navigate('admin')">Admin</a>
+            </div>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="btn-icon" aria-label="Toggle Dark Mode">
+                    <i data-lucide="moon"></i>
+                </button>
+                <button class="btn-primary">Sign In</button>
+            </div>
+        </nav>
+        
+        <main id="main-content">
+            <!-- Dynamic pages will be injected here -->
+        </main>
+        
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i data-lucide="home"></i>
+                    <span>RentHub</span>
+                    <p>Find your perfect home easily and securely.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#">About Us</a>
+                    <a href="#">Contact</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
